@@ -1,0 +1,29 @@
+.container{
+  font-size: 30px;
+  text-align: center;
+  justify-content: center;
+  vertical-align: middle;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 70vh;
+  width: 100vw;
+  a{
+    color: red;
+    text-decoration: none;
+    font-weight: 900;
+    margin: 0 0 10vh 0;
+  }
+  button{
+  background-color: #ffcb08;
+  border: none;
+  color: #3561ad;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  }
+}

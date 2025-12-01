@@ -64,7 +64,7 @@ export class PokemonList implements OnInit {
     this.loadPageData();
   }
 
-  // Safe page click handler for ellipsis pagination
+  
   onPageClick(p: number | string) {
     if (typeof p === 'number') {
       this.changePage(p);

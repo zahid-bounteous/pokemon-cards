@@ -4,9 +4,10 @@
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
-    "build": "ng build",
+    "build": "ng build --configuration production --no-prerender",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
+    "build:ssr": "ng build && ng run pokemon-cards:server",
     "serve:ssr:pokemon-cards": "node dist/pokemon-cards/server/server.mjs"
   },
   "prettier": {

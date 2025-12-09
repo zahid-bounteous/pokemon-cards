@@ -1,13 +1,42 @@
-header{
-  padding: 20px 0px;
-  text-align: center;
-  background-color: #3561ad;
-  a{
+header {
+    padding: 20px 0px;
+    text-align: center;
+    background-color: #3561ad;
+}
+
+header a {
     text-transform: uppercase;
     color: #ffcb08;
     letter-spacing: 3px;
     text-decoration: none;
     font-weight: bolder;
     font-size: 23px;
-  }
+    /* Important for animation: set display to inline-block and transition */
+    display: inline-block;
+    transition: transform 0.2s ease-in-out; 
+}
+
+/* Define the animation when the link is hovered */
+header a:hover {
+    /* Apply the bounce animation */
+    animation: bounce 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+}
+
+/* Define the keyframes for the bounce effect */
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0); /* Start and end positions */
+    }
+    20% {
+        transform: translateY(-1px); /* Move up in the middle of the animation */
+    }
+    40% {
+        transform: translateY(-2px); /* Move up in the middle of the animation */
+    }
+    60% {
+        transform: translateY(-2px); /* Slightly less high */
+    }
+    80% {
+        transform: translateY(-1px); /* Move up in the middle of the animation */
+    }
 }

@@ -1,43 +1,88 @@
-.pokemon-grid{
+.pokemon-grid {
   display: grid;
-  grid-gap:16px ;
+  grid-gap: 16px;
   padding: 20px;
-  grid-template-columns: repeat(auto-fit,minmax(23%, 1fr));
+  grid-template-columns: repeat(1, 1fr);
 
-  .box{
+  @media (min-width: 540px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (min-width: 820px) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  @media (min-width: 1240px) {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .box {
     width: 100%;
-    max-width: 400px;
+    max-width: 100%;
     height: 300px;
-    box-shadow: 1px 2px 5px rgb(0, 0,0,0.3);
+    box-shadow: 1px 2px 5px rgba(0,0,0,0.3);
     border-radius: 5%;
     display: grid;
     text-align: center;
     background-color: #fff2c12b;
+    transition: transform .2s ease, box-shadow .2s ease;
+
     &:hover {
       transform: scale(1.01);
-      box-shadow: 1px 5px 5px #3561ad;
     }
-    
-    img{
-      width: 30%;
-      display: block;
+
+    img {
+      width: 40%;
       margin: 0 auto;
     }
-    .title{
+
+    .title {
       font-style: oblique;
-      font-size: 2rem;
-      color:#3561ad;
+      font-size: 1.5rem;
+      color: #3561ad;
       text-transform: capitalize;
     }
-    .details{
+
+    .details {
       display: flex;
       justify-content: space-around;
-      p{
+
+      p {
         white-space: nowrap;
       }
     }
   }
+
+  /* ---------------------------
+     COLOR CYCLE BASED ON ORDER
+     --------------------------- */
+
+  /* BLUE → card 1,5,9... */
+  .box:nth-child(4n + 1):hover {
+    box-shadow: 0 0 10px 2px #3561ad;
+    background-color: #ffe60030;
+  }
+
+  /* GREEN → card 2,6,10... */
+  .box:nth-child(4n + 2):hover {
+    box-shadow: 0 0 10px 2px #28a745;
+    background-color: #ff040028;
+  }
+
+  /* YELLOW → card 3,7,11... */
+  .box:nth-child(4n + 3):hover {
+    box-shadow: 0 0 10px 2px #ffeb3bae;
+    background-color: #005eff1e;
+  }
+
+  /* RED → card 4,8,12... */
+  .box:nth-child(4n + 4):hover {
+    box-shadow: 0 0 10px 2px #e53835ae;
+    background-color: #00ff3c26;
+  }
 }
+
+
 .search-box {
   width: 100%;
   max-width: 300px;

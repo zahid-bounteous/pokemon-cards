@@ -62,7 +62,7 @@ h1 {
     &:hover {
       transform: scale(1.1);
       cursor: pointer;
-      outline: 3px solid #3561ad;
+      outline: 3px solid #3561adc9;
     }
   }
 }
@@ -94,11 +94,45 @@ h1 {
   color: #3561ad;
   &:hover {
       transform: scale(1.001);
-      outline: 3px solid #3561ad;
+      outline: 3px solid #3561ad80;
     }
 }
 
 /* Blue labels */
 b {
   color: #3561ad;
+}
+.header-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-bottom: 15px;
+  padding: 0 1rem;
+
+  h1 {
+    margin: 0;
+    font-size: 2.5rem;
+
+    @media (max-width: 600px) {
+      font-size: 1.8rem;  // smaller title on mobile
+      text-align: center;
+    }
+  }
+
+  .back-btn {
+    position: absolute;
+    left: 0;           // stick to the left
+    padding: 8px 16px;
+    font-size: 1rem;
+    margin: 0 0 0 20px;
+    background: #ffcb05;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 100%;
+    @media (max-width: 600px) {
+      padding: 4px 8px;
+      font-size: 0.9rem;
+    }
+  }
 }

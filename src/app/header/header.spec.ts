@@ -26,10 +26,10 @@ describe('Header Component', () => {
     expect(header).toBeTruthy();
   });
 
-  it('should contain an <a> tag with routerLink="home"', () => {
+  it('should contain an <a> tag with routerLink="/"', () => {
     const anchor = fixture.debugElement.query(By.css('a'));
     expect(anchor).toBeTruthy();
-    expect(anchor.attributes['ng-reflect-router-link']).toBe('home');
+    expect(anchor.attributes['ng-reflect-router-link']).toBe('/');
   });
 
   it('should show text "Pokemon Cards" inside anchor', () => {

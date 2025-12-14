@@ -3,9 +3,7 @@ import { PokemonList } from './pokemon-list/pokemon-list';
 import { Notfound } from './notfound/notfound';
 
 export const routes: Routes = [
-  // { path: '',
-  //    redirectTo: '',
-  //     pathMatch: 'full' },
+  
   { path: '', component: PokemonList },
   {
     path: 'details/:name',
